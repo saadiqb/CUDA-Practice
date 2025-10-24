@@ -1,4 +1,4 @@
-# CUDA Programming Projects
+# CUDA Programming
 
 A collection of CUDA programs demonstrating GPU computing techniques, primarily focused on matrix multiplication algorithms.
 
